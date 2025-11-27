@@ -1,0 +1,8 @@
+const express = require('express');
+const route = express.Router();
+const { getWeather } = require('../controllers/weatherController');
+
+
+route.get('/weather',getWeather); 
+
+module.exports = route;
